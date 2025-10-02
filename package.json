@@ -1,0 +1,19 @@
+{
+  "name": "ashish-ghodvinde-app",
+  "version": "1.0.0",
+  "description": "Basic Node.js app for Ashish Ghodvinde",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "Ashish Ghodvinde",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
